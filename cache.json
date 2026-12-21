@@ -2,7 +2,7 @@
  "about": "ETags from the last Hub sync and what was kept from each answer (hub/sync.py).",
  "entries": {
   "/orgs/djazairdev/repos?type=public&sort=full_name&per_page=100&page=1": {
-   "etag": "\"691c3ab5bbd5e54575d2acdb43cf7fed8f2f7764795a572b0183a5b17e897939\"",
+   "etag": "\"3d6ba7328de6e1274bbca2c35d296df1f5ed90a6e3cc969df4ca5406f7ef97e7\"",
    "data": {
     "n": 8,
     "repos": [
@@ -109,7 +109,7 @@
    }
   },
   "/repos/djazairdev/djazair.dev": {
-   "etag": "\"053d3180db8f63b8c5a5b8af47927a1524dd3de51ad222df8f31742ee88d8846\"",
+   "etag": "\"2b1c539c7da6ca20a42ed2af165dbac6010db0fbe9b7aae8e211c17f995dd016\"",
    "data": {
     "full_name": "djazairdev/djazair.dev",
     "url": "https://github.com/djazairdev/djazair.dev",
@@ -124,11 +124,11 @@
    }
   },
   "/repos/djazairdev/djazair.dev/commits?sha=main&per_page=1": {
-   "etag": "\"d544f02e4dbac00d28236b153bf50f200b9915c4cc7f8e887fd66ce5400de9a1\"",
+   "etag": "\"32aa26390b07f1310e477053ceebb663db37623f681c0cbceded850c15a12ac1\"",
    "data": "2026-11-06T10:18:23Z"
   },
   "/repos/djazairdev/djazair.dev/issues?state=open&labels=good%20first%20issue&per_page=100&page=1": {
-   "etag": "\"21e4b71e6edaee70e3c5a2a212dc60802b6c59d995067ee91404c9c1a6499d9a\"",
+   "etag": "\"8293012e7f08a4379f2c238428112e54ab2aa41d40c12b015299d50cb06daf35\"",
    "data": {
     "n": 5,
     "issues": [
@@ -191,7 +191,7 @@
    }
   },
   "/repos/djazairdev/djazair.dev/issues?state=open&labels=help%20wanted&per_page=100&page=1": {
-   "etag": "\"abee304a6eec93d37717b4de02b7df96d7eb34ea1443aaf7d876c65c1759453e\"",
+   "etag": "\"df8babf12c9bd29c51489e82d2859f04e910b7c12ed3e8ab90ea0f4004cb1640\"",
    "data": {
     "n": 7,
     "issues": [
@@ -285,7 +285,7 @@
    }
   },
   "/repos/djazairdev/wilayas": {
-   "etag": "\"4e61addbca8b928acc368a8212893ff37edb16a09cd7d116af7e0a860e0ac22a\"",
+   "etag": "\"051bfbae9201800f599edeade8cc4616113817d6e3860c6582baa6d5d6096413\"",
    "data": {
     "full_name": "djazairdev/wilayas",
     "url": "https://github.com/djazairdev/wilayas",
@@ -300,11 +300,11 @@
    }
   },
   "/repos/djazairdev/wilayas/commits?sha=main&per_page=1": {
-   "etag": "\"902dc9281660801cfee1ef64e3d0ddee7edb67008d717a5587b0f724bbbcdc7b\"",
+   "etag": "\"c3411b1dcfebb081e9e5767e45ec38dce0336cff868ab8dd784fb5898a470b08\"",
    "data": "2026-11-21T09:57:46Z"
   },
   "/repos/djazairdev/wilayas/issues?state=open&labels=good%20first%20issue&per_page=100&page=1": {
-   "etag": "\"a96b5476963b555b3b2de069ea833453977197714670ac5c461b7a59fdc42446\"",
+   "etag": "\"2d63067aad0868fb45546d5c461f36b2dde84a4edfe7e25d7676bbfd03b343c8\"",
    "data": {
     "n": 5,
     "issues": [
@@ -365,7 +365,7 @@
    }
   },
   "/repos/djazairdev/wilayas/issues?state=open&labels=help%20wanted&per_page=100&page=1": {
-   "etag": "\"b8720526b99de2f0e7a018fdc6666af8a66a7bf5662ea73f7bdbe249d97da59f\"",
+   "etag": "\"48514d5e81f746bb6517389779cd04d4259e2157ef69d763f195cff48aa8a708\"",
    "data": {
     "n": 2,
     "issues": [
@@ -395,7 +395,7 @@
    }
   },
   "/repos/djazairdev/detent": {
-   "etag": "\"b3ea2979b2e673a17811d88062df6ce65549c41fd9fa7dcf8ac216a2072c8d10\"",
+   "etag": "\"74a13a1c7423f843bad88b36c40b87e9635013f4171265a2bd3ec7e1152cadaa\"",
    "data": {
     "full_name": "djazairdev/detent",
     "url": "https://github.com/djazairdev/detent",
@@ -410,11 +410,11 @@
    }
   },
   "/repos/djazairdev/detent/commits?sha=main&per_page=1": {
-   "etag": "\"2d5060b480a9afdccdbe6ddcc9d69648c6622790031bdab911b72cc537a90368\"",
+   "etag": "\"947cd35e2d7478d304da6d709358ddd9152f17df81dedff6ad896f600e58f001\"",
    "data": "2026-10-15T10:20:41Z"
   },
   "/repos/djazairdev/detent/issues?state=open&labels=good%20first%20issue&per_page=100&page=1": {
-   "etag": "\"4d604095fb78fb6d48556a6e297d4ec56dfaeba7f2e75ed5ea298ffc53dbe2ba\"",
+   "etag": "\"223a81adc469911c18599119e006b28cc0f53f801032ef0b2d77ad68f0fa971d\"",
    "data": {
     "n": 6,
     "issues": [
@@ -489,7 +489,7 @@
    }
   },
   "/repos/djazairdev/detent/issues?state=open&labels=help%20wanted&per_page=100&page=1": {
-   "etag": "\"b3de4f8578c106bb54010eceda313d618fdbd62ce9dbd04d79b0eefb406e2c05\"",
+   "etag": "\"d6b4a72ed447d75dce0b8fc92be8dcb05889af86d90a94823e9ff07ec8606cb1\"",
    "data": {
     "n": 8,
     "issues": [
@@ -585,7 +585,7 @@
    }
   },
   "/repos/djazairdev/founders.coffee": {
-   "etag": "\"6c345bc21b8503f65ae6d8b3e87d4d5878554e8615e2b9159796bb42ee976309\"",
+   "etag": "\"5b87c781eaca3d14d5691961a46021a8115b5a7f1f444983e1aec4e1deae9b80\"",
    "data": {
     "full_name": "djazairdev/founders.coffee",
     "url": "https://github.com/djazairdev/founders.coffee",
@@ -600,11 +600,11 @@
    }
   },
   "/repos/djazairdev/founders.coffee/commits?sha=main&per_page=1": {
-   "etag": "\"5ba1316bc03d4353e0173fe01e788c5a0cac7d4575396bf84f6e9b6172fd3a31\"",
+   "etag": "\"a046a798a5506604ebfffe63e1b470fa093053cc71479b2b9f976ec9e33b74ae\"",
    "data": "2026-11-22T15:58:56Z"
   },
   "/repos/djazairdev/founders.coffee/issues?state=open&labels=good%20first%20issue&per_page=100&page=1": {
-   "etag": "\"1cbe886e079303e63f5bc57cdcc93919d95a4823b6a99335168ee931e70a147f\"",
+   "etag": "\"9a14e0846008fc5b4ede1788b277e76abc9370ee3d955fe76609ad9b340c8a98\"",
    "data": {
     "n": 8,
     "issues": [
@@ -710,7 +710,7 @@
    }
   },
   "/repos/djazairdev/founders.coffee/issues?state=open&labels=help%20wanted&per_page=100&page=1": {
-   "etag": "\"4fa64aa82656f0d906820da11efc13bee2a08d9be2d5bc588f6fd4bbd12dacec\"",
+   "etag": "\"b6bd12ece81faaa5151f2d14a9732f80ca00a2659d05f9be4bd0565aa57b8201\"",
    "data": {
     "n": 2,
     "issues": [
@@ -747,7 +747,7 @@
    }
   },
   "/repos/djazairdev/minhajna": {
-   "etag": "\"cf73b971986b970b20003171ba13edc7630830e627eb9e8c142ae695ef7b99c4\"",
+   "etag": "\"39be734513ff4e9ac1003ff566f16345ad660c0105a2778c3b1f7344d54ee775\"",
    "data": {
     "full_name": "djazairdev/minhajna",
     "url": "https://github.com/djazairdev/minhajna",
@@ -762,11 +762,11 @@
    }
   },
   "/repos/djazairdev/minhajna/commits?sha=main&per_page=1": {
-   "etag": "\"d2830926ce78d003322b11b18037b1b04a08342cfe0d305c83fa73a64d93243c\"",
+   "etag": "\"ad5b27a1744e83be912c528f8db5d916b46616ba7c5409afe049cd23c0af2e0c\"",
    "data": "2026-11-08T12:50:52Z"
   },
   "/repos/djazairdev/minhajna/issues?state=open&labels=good%20first%20issue&per_page=100&page=1": {
-   "etag": "\"60326b0f4f088368f6a6c21a85117473f04c257786aa1af13c10a829cf043098\"",
+   "etag": "\"ba7dc73b75dc2f60c2d30b885a6e2cd4a1f5c0eddb138b8a003bbb443a6dd56d\"",
    "data": {
     "n": 4,
     "issues": [
@@ -820,7 +820,7 @@
    }
   },
   "/repos/djazairdev/minhajna/issues?state=open&labels=help%20wanted&per_page=100&page=1": {
-   "etag": "\"5ea083bdff28b1f86cea1922954034f37a9db0eba10a5cefcc32f5c43199fa64\"",
+   "etag": "\"48d34d1233d94f33a40e45164a2876f20335bf7330357af0b6cdf24b1702d5a3\"",
    "data": {
     "n": 3,
     "issues": [
