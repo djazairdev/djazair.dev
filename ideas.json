@@ -1,6 +1,6 @@
 {
  "about": "Project ideas from the Ideas category of GitHub Discussions, ranked by votes (hub/ideas.py, docs/hub-ideas.md). Titles and counts only: no usernames.",
- "generated_at": "2026-12-31T20:11:56Z",
+ "generated_at": "2027-01-01T07:36:52Z",
  "category": "https://github.com/orgs/djazairdev/discussions/categories/ideas",
  "ideas": [
   {
@@ -87,5 +87,61 @@
    "status": "open"
   }
  ],
- "rounds": []
+ "rounds": [
+  {
+   "quarter": "2026-Q4",
+   "counted_at": "2027-01-01T07:36:52Z",
+   "ranking": [
+    {
+     "number": 3,
+     "url": "https://github.com/orgs/djazairdev/discussions/3",
+     "title": "keep React Native native libraries to the processors you ship",
+     "votes": 1,
+     "champion": false
+    },
+    {
+     "number": 4,
+     "url": "https://github.com/orgs/djazairdev/discussions/4",
+     "title": "fix React Native text clipped on Android 15 (useBoundsForWidth)",
+     "votes": 1,
+     "champion": false
+    },
+    {
+     "number": 5,
+     "url": "https://github.com/orgs/djazairdev/discussions/5",
+     "title": "check a signed APK against its rebuild, with no dependencies",
+     "votes": 1,
+     "champion": false
+    },
+    {
+     "number": 6,
+     "url": "https://github.com/orgs/djazairdev/discussions/6",
+     "title": "a reproducible-release checker for React Native split APKs",
+     "votes": 1,
+     "champion": false
+    },
+    {
+     "number": 7,
+     "url": "https://github.com/orgs/djazairdev/discussions/7",
+     "title": "a fail-closed, route-aware screen guard for React Navigation",
+     "votes": 1,
+     "champion": false
+    },
+    {
+     "number": 8,
+     "url": "https://github.com/orgs/djazairdev/discussions/8",
+     "title": "a privacy-first PDF print and save module for React Native",
+     "votes": 1,
+     "champion": false
+    },
+    {
+     "number": 9,
+     "url": "https://github.com/orgs/djazairdev/discussions/9",
+     "title": "an open Arabic voice for Android that reads the vowel marks",
+     "votes": 1,
+     "champion": false
+    }
+   ]
+  }
+ ]
 }
